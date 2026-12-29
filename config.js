@@ -2,5 +2,5 @@
 // Never put a service_role key in this file.
 window.BUBILZ_CONFIG = {
   url: 'YOUR_SUPABASE_PROJECT_URL',
-  anonKey: 'YOUR_SUPABASE_ANON_PUBLIC_KEY'
+  anonKey: 'sb_publishable_a9eKMyOllMy_aqyRObNtIw_3hXNiypA'
 };
